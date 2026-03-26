@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+datasets
+ragas
+langchain-core
+langchain
+langchain-community
+langchain-chroma
+langchain-azure-ai[v1]
+azure-ai-inference
+chromadb
+sentence-transformers
+langchain-huggingface
